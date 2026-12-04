@@ -1,0 +1,148 @@
+<script>
+
+
+// 1. Count Positive, Negative and Zeros
+
+let arr1 = [5, -2, 0, 8, -4, 0];
+
+let positive = 0;
+let negative = 0;
+let zeros = 0;
+
+for (let i = 0; i < arr1.length; i++) {
+    if (arr1[i] > 0) {
+        positive++;
+    } else if (arr1[i] < 0) {
+        negative++;
+    } else {
+        zeros++;
+    }
+}
+
+console.log("1. Positive:", positive, "Negative:", negative, "Zeros:", zeros);
+
+
+// 2. Copy Only Odd Numbers
+
+let arr2 = [10, 15, 20, 25, 30, 35];
+let odd = [];
+
+for (let i = 0; i < arr2.length; i++) {
+    if (arr2[i] % 2 !== 0) {
+        odd[odd.length] = arr2[i];
+    }
+}
+
+console.log("2. Odd Numbers:", odd);
+
+
+// 3. Find Last Index of Target
+
+let arr3 = [10, 20, 30, 20, 40];
+let target = 20;
+let lastIndex = -1;
+
+for (let i = 0; i < arr3.length; i++) {
+    if (arr3[i] === target) {
+        lastIndex = i;
+    }
+}
+
+console.log("3. Last Index:", lastIndex);
+
+
+// 4. Reverse Array into New Array
+
+let arr4 = [10, 20, 30, 40];
+let reverse = [];
+
+for (let i = arr4.length - 1; i >= 0; i--) {
+    reverse[reverse.length] = arr4[i];
+}
+
+console.log("4. Reverse Array:", reverse);
+
+
+// 5. Find Second Smallest Distinct Number
+
+let arr5 = [8, 3, 1, 1, 2, 5];
+
+let smallest = Infinity;
+let secondSmallest = Infinity;
+
+for (let i = 0; i < arr5.length; i++) {
+    if (arr5[i] < smallest) {
+        secondSmallest = smallest;
+        smallest = arr5[i];
+    } else if (arr5[i] > smallest && arr5[i] < secondSmallest) {
+        secondSmallest = arr5[i];
+    }
+}
+
+console.log("5. Second Smallest:", secondSmallest);
+
+
+// 6. Print Each Element on New Line
+
+let arr6 = [10, 20, 30];
+
+console.log("6. Each Element:");
+
+for (let i = 0; i < arr6.length; i++) {
+    console.log(arr6[i]);
+}
+
+
+// 7. Find Sum of All Elements
+
+let arr7 = [5, 10, 15];
+let sum = 0;
+
+for (let i = 0; i < arr7.length; i++) {
+    sum = sum + arr7[i];
+}
+
+console.log("7. Sum:", sum);
+
+
+// 8. Print Only Even Numbers
+
+let arr8 = [1, 2, 3, 4, 5, 6];
+
+console.log("8. Even Numbers:");
+
+for (let i = 0; i < arr8.length; i++) {
+    if (arr8[i] % 2 === 0) {
+        console.log(arr8[i]);
+    }
+}
+
+
+// 9. Count Numbers Greater Than 10
+
+let arr9 = [5, 12, 8, 20, 10];
+let count = 0;
+
+for (let i = 0; i < arr9.length; i++) {
+    if (arr9[i] > 10) {
+        count++;
+    }
+}
+
+console.log("9. Count Greater Than 10:", count);
+
+
+// 10. Double Each Value in Array
+
+let arr10 = [2, 4, 6];
+let doubled = [];
+
+for (let i = 0; i < arr10.length; i++) {
+    doubled[i] = arr10[i] * 2;
+}
+
+console.log("10. Doubled Array:", doubled);
+
+
+
+</script>
