@@ -1,150 +1,70 @@
 <script>
 
 
-// const objarr = [
-//     { name: "react", price: 2000 },
-//     { name: "JS", price: 5000 },
-//     { name: "Node", price: 36000 },
-//     { name: "HTML", price: 39000 },
-//     { name: "CSS", price: 5000 }
-// ];
 
 
+//  find() and filter()
+const courses = [
+    { name: "React", price: 7000 },
+    { name: "JS", price: 5000 },
+    { name: "Node", price: 36000 },
+    { name: "HTML", price: 37000 },
+    { name: "CSS", price: 5000 }
+];
 
-// const numbers = [3, 5, 9, 10, 12, 14];
+console.log("Task 1:");
 
-// numbers.forEach((num) => {
-//     if (num % 3 === 0) {
-//         console.log(num);
-//     }
-// });
+const firstCourse = courses.find(
+    (course) => course.price >= 5000 && course.price <= 10000
+);
+console.log("Find:", firstCourse);
 
+const allCourses = courses.filter(
+    (course) => course.price >= 5000 && course.price <= 10000
+);
+console.log("Filter:", allCourses);
 
 
+//  Shopping Cart
+const cart = [
+    { name: "Keyboard", price: 800, quantity: 2 },
+    { name: "Mouse", price: 500, quantity: 0 },
+    { name: "Headset", price: 1200, quantity: 1 }
+];
 
+console.log("Task 2:");
 
-// const courseNames = objarr.map((course) => {
-//     return course.name;
-// });
+const activeItems = cart.filter((item) => item.quantity > 0);
 
-// console.log(courseNames);
+const result = activeItems.map((item) => ({
+    name: item.name,
+    subtotal: item.price * item.quantity
+}));
 
+console.log("Cart Items:", result);
 
+const total = result.reduce(
+    (sum, item) => sum + item.subtotal, 0
+);
 
+console.log("Total:", total);
 
-// const result = objarr.find((course) => {
-//     return course.price > 30000;
-// });
 
-// console.log(result);
+//  map() without return
+const marks = [45, 60, 75];
 
+console.log("Task 3:");
 
+const updatedMarks = marks.map((mark) => {
+    return mark + 5;
+});
 
+console.log("Updated Marks:", updatedMarks);
 
-
-// const result = objarr.filter((course) => {
-//     return course.price <= 7000;
-// });
-
-// console.log(result);
-
-
-
-
-
-// const total = objarr.reduce((sum, course) => {
-//     return sum + course.price;
-// }, 0);
-
-// const average = total / objarr.length;
-
-// console.log("Total:", total);
-// console.log("Average:", average);
-
-
-
-
-
-
-// const firstMatch = objarr.find((course) => {
-//     return course.price >= 5000 && course.price <= 10000;
-// });
-
-// console.log(firstMatch);
-
-// const allMatches = objarr.filter((course) => {
-//     return course.price >= 5000 && course.price <= 10000;
-// });
-
-// console.log(allMatches);
-
-
-
-
-
-
-// const cart = [
-//     { name: "Keyboard", price: 800, quantity: 2 },
-//     { name: "Mouse", price: 500, quantity: 0 },
-//     { name: "Headset", price: 1200, quantity: 1 }
-// ];
-
-// // Step 1: Remove products with quantity 0
-// const selectedProducts = cart.filter((product) => {
-//     return product.quantity > 0;
-// });
-
-// // Step 2: Calculate each product subtotal
-// const productDetails = selectedProducts.map((product) => {
-//     return {
-//         name: product.name,
-//         subtotal: product.price * product.quantity
-//     };
-// });
-
-// // Step 3: Calculate final bill
-// const finalBill = productDetails.reduce((total, product) => {
-//     return total + product.subtotal;
-// }, 0);
-
-// console.log(productDetails);
-// console.log("Final Bill:", finalBill);
-
-
-
-
-
-// const marks = [45, 60, 75];
-
-// const updatedMarks = marks.map((mark) => {
-//     mark + 5;
-// });
-
-// console.log(updatedMarks);
-
-
-
-
-
-// const marks = [45, 60, 75];
-
-// const updatedMarks = marks.map((mark) => {
-//     return mark + 5;
-// });
-
-// console.log(updatedMarks);
-
-// // Print one by one
-// updatedMarks.forEach((mark) => {
-//     console.log(mark);
-// });
-
-
-
-
-
-
-
+// Using forEach()
+marks.forEach((mark) => {
+    console.log(mark + 5);
+});
 
 
 </script>

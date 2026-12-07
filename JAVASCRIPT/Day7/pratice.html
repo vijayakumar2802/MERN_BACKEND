@@ -1,0 +1,69 @@
+<script>
+
+
+
+const objarr = [
+    { name: "react", price: 7000 },
+    { name: "JS", price: 5000 },
+    { name: "Node", price: 36000 },
+    { name: "HTML", price: 37000 },
+    { name: "CSS", price: 5000 }
+];
+
+// 1. forEach() - Multiples of 3
+const arr = [3, 5, 9, 10, 12, 14];
+
+console.log("Task 1:");
+
+arr.forEach((num) => {
+    if (num % 3 === 0) {
+        console.log(num);
+    }
+});
+
+
+// 2. map() - Extract course names
+console.log("Task 2:");
+
+const names = objarr.map((course) => {
+    return course.name;
+});
+
+console.log(names);
+
+
+// 3. find() - First course above 30000
+console.log("Task 3:");
+
+const first = objarr.find((course) => {
+    return course.price > 30000;
+});
+
+console.log(first);
+
+
+// 4. filter() - Courses below or equal to 7000
+console.log("Task 4:");
+
+const filtered = objarr.filter((course) => {
+    return course.price <= 7000;
+});
+
+console.log(filtered);
+
+
+// 5. reduce() - Total and Average
+console.log("Task 5:");
+
+const total = objarr.reduce((sum, course) => {
+    return sum + course.price;
+}, 0);
+
+const average = total / objarr.length;
+
+console.log("Total:", total);
+console.log("Average:", average);
+
+
+
+</script>
