@@ -1,0 +1,26 @@
+<script>
+
+
+function waitMessage() {
+    return new Promise(function(resolve) {
+
+        setTimeout(function() {
+            resolve("Your Task is Ready!");
+        }, 3000);
+
+    });
+}
+
+async function startProcess() {
+    console.log("Please Wait...");
+
+    let message = await waitMessage();
+
+    console.log(message);
+    console.log("Thank You!");
+}
+
+startProcess();
+
+
+</script>

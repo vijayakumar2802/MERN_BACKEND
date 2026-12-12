@@ -1,0 +1,22 @@
+<script>
+
+function createCounter() {
+    let value = 10;
+
+    function increase() {
+        value = value + 1;
+        console.log(value);
+    }
+
+    return increase;
+}
+
+let myCounter = createCounter();
+
+myCounter();
+myCounter();
+myCounter();
+myCounter();
+myCounter();
+
+</script>

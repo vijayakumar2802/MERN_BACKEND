@@ -1,0 +1,28 @@
+<script>
+
+
+function findResult(number) {
+    let promise = new Promise(function(resolve, reject) {
+
+        if (number % 2 !== 0) {
+            resolve("Odd Number");
+        } else {
+            reject("Even Number");
+        }
+
+    });
+
+    return promise;
+}
+
+findResult(15)
+    .then(data => console.log(data))
+    .catch(error => console.log(error));
+
+findResult(20)
+    .then(data => console.log(data))
+    .catch(error => console.log(error));
+
+
+
+</script>
